@@ -1,0 +1,9 @@
+/out/
+/db.properties
+/lib/*.jar
+*.class
+.idea/
+.project
+.classpath
+.settings/
+.DS_Store
