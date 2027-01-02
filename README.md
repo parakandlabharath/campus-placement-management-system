@@ -42,7 +42,7 @@ campus-placement-management-system/
 
 ## Prerequisites
 
-- JDK 21 or later
+- JDK 17 or later
 - MySQL Server 8.0 or later
 - MySQL Connector/J
 
@@ -129,7 +129,7 @@ chmod +x run.sh
 ## Notes
 
 - This is an academic console-based project, not a production-ready web application.
-- The admin menu is intended for demonstration and does not implement secure admin authentication.
+- The admin menu has no authentication. The student menu identifies a student using only a numeric student ID; this does not verify identity or protect personal records. Use sample data only until proper authentication and authorization are implemented.
 - The actual `db.properties` file and downloaded connector JAR are intentionally excluded from version control.
 
 ---
